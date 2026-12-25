@@ -1,0 +1,16 @@
+{
+  "id": "games",
+  "version": "1.0.0",
+  "format": 5,
+  "name": {"tr": "Oyun Merkezi", "en": "Game Center", "de": "Spielezentrum", "zh": "游戏中心"},
+  "summary": {
+    "tr": "Klasik konsol oyunlarını oyun kolu ya da kumandayla televizyonda oyna. Bıraktığın yerden devam edersin.",
+    "en": "Play classic console games on the TV with a controller or the remote, and go on where you left off.",
+    "de": "Spiele klassische Konsolenspiele auf dem Fernseher, mit Controller oder Fernbedienung, und mach dort weiter, wo du warst.",
+    "zh": "用手柄或遥控器在电视上玩经典主机游戏，并从上次的位置继续。"
+  },
+  "notice": "libretro",
+  "icon": "game",
+  "colors": ["#7c60ff", "#462cbe"],
+  "abilities": ["games"]
+}
